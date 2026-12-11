@@ -10,8 +10,10 @@ Public LEI/ISIN identifiers are reused to demonstrate SBTi CTA matching;
 matched statuses are not claims about the fictional companies. Treat all
 results as illustrations. CTA coverage depends on the selected snapshot.
 
-Notebook 4b has a different input format and continues to use
-`example_data_provider_TS.xlsx`, containing ready-made scores.
+Notebook 4b (`4b_prescored_portfolio_analysis.ipynb`) and the app's
+**Pre-scored portfolio** option use a different input format:
+`example_data_provider_TS.xlsx`, with temperature scores for 300 fictional
+companies, one row per company × scope × time frame.
 The smaller `example_portfolio.csv` and `data_provider_example.xlsx` remain
 available for compatibility but are no longer the target-based notebook defaults.
 

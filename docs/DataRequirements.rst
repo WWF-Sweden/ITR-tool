@@ -14,9 +14,9 @@ Choose the input workflow
    * - Calculate temperature scores from targets
      - Portfolio plus company fundamentals/emissions and target data.
      - :download:`Portfolio CSV <PortfolioTemplate.csv>` and :download:`provider workbook <DataProviderTemplate.xlsx>`.
-   * - Aggregate existing company temperature scores
+   * - Analyse a pre-scored portfolio
      - One table containing scores, holdings, scopes and timeframes, plus data needed for the selected weighting method.
-     - :download:`Ready-made scores workbook <ReadyMadeScoresTemplate.xlsx>` and notebook 4b in :doc:`notebooks`.
+     - :download:`Pre-scored template <ReadyMadeScoresTemplate.xlsx>` and notebook 4b (Pre-scored portfolio analysis) in :doc:`notebooks`.   
    * - Calculate standalone portfolio coverage (WATS)
      - Portfolio with investment values and LEI/ISIN identifiers, plus SBTi CTA data. No emissions or target workbook.
      - The standalone coverage notebook in :doc:`notebooks`.
@@ -122,10 +122,10 @@ portfolio-score workflow below. See the
 for its meaning. Invalid targets can be skipped; review validation output
 and default-score use before interpreting results.
 
-Ready-made company scores
--------------------------
+Pre-scored portfolio
+--------------------
 
-The app's 4b importer reads the first sheet of an Excel file. Required
+The app's **Pre-scored portfolio** option reads the first sheet of an Excel file. Required
 columns are ``company_id``, ``company_name``, ``investment_value``,
 ``scope``, ``time_frame`` and ``temperature_score``. Use scope codes
 ``S1``, ``S2``, ``S1S2``, ``S3`` or ``S1S2S3`` and timeframe codes
@@ -139,7 +139,7 @@ above. Supported grouping fields include sector, region, country and
 industry levels. The app drops unsupported extra columns. This workflow
 does not recalculate targets and does not offer coverage or scenarios in
 the app. Python aggregation also needs ``temperature_results``; notebook
-4b shows how to prepare it. See :doc:`FunctionalOverview` for interpretation.
+4b (Pre-scored portfolio analysis) shows how to prepare it. See :doc:`FunctionalOverview` for interpretation.
 
 .. _sbti-status:
 

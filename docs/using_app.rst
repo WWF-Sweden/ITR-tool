@@ -46,26 +46,29 @@ any data-cleaning or validation messages before running the analysis.
 Changes to scoring inputs or parameters require **Run Analysis** again.
 To load a different source, use **Reload / Change Source**.
 
-Use pre-scored data (4b format)
--------------------------------
+Analyse a pre-scored portfolio
+------------------------------
 
-Choose **Pre-scored Data (4b format)** to aggregate temperature scores
-already calculated by a data provider. Upload one Excel workbook, using
-its first sheet, with one row per company, scope and timeframe combination.
-Start with the :download:`ready-made scores template <ReadyMadeScoresTemplate.xlsx>`.
+Choose **Pre-scored portfolio** to aggregate temperature scores you already
+have, for example from a data provider. Select **Sample file** to try the
+feature with 300 fictional companies, or **Upload my own file**. The sample
+file can also be downloaded and used as a template.
 
-The required columns are ``company_id``, ``company_name``,
-``investment_value``, ``scope``, ``time_frame`` and ``temperature_score``.
-For example, use ``S1S2`` for a combined scope and ``MID`` for a timeframe.
-Select scopes and timeframes present in the file. WATS uses investment
-values; other methods also require the relevant emissions and financial
-columns listed in :doc:`DataRequirements`.
+Use one Excel workbook, with the data on its first sheet and one row per
+company, scope and timeframe combination. The required columns are
+``company_id``, ``company_name``, ``investment_value``, ``scope``,
+``time_frame`` and ``temperature_score``. For example, use ``S1S2`` for a
+combined scope and ``MID`` for a timeframe. Select scopes and timeframes
+present in the file. WATS uses investment values; other methods also
+require the relevant emissions and financial columns listed in
+:doc:`DataRequirements`.
 
 The app aggregates these scores without recalculating company targets.
 Portfolio coverage, SBTi Factor adjustments, target editing and what-if
 scenarios are not available in this mode. Additional columns are limited
 to those supported by the pre-scored importer; use Python for custom
-extensions. For a worked example, see notebook 4b in :doc:`notebooks`.
+extensions. For a worked example, see notebook 4b (Pre-scored portfolio
+analysis) in :doc:`notebooks`.
 
 Analysis parameters and portfolio coverage
 ------------------------------------------
@@ -101,9 +104,10 @@ Results, scenarios and export
 
 **Portfolio Overview** shows the aggregated scores by timeframe and scope.
 **Hotspot Analysis** provides filters and chart options, and **Company
-Analysis** shows individual scores and contributing companies. Read chart
-labels carefully: filtered or descriptive charts do not necessarily use
-the same weighting as the selected portfolio aggregation method.
+Analysis** shows individual scores and contributing companies. Hotspot Analysis, 
+Company Analysis and the engagement candidates in What-If
+Scenarios use the selected aggregation method, for one timeframe and scope
+at a time.
 
 In **What-If Scenarios**, choose a scenario type, engagement type and
 comparison timeframe/scope. Select engagement candidates when applicable
