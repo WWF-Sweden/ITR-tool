@@ -62,7 +62,7 @@
 <li class="toctree-l3"><a class="reference internal" href="#target-data">Target data</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="#ready-made-company-scores">Ready-made company scores</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#pre-scored-portfolio">Pre-scored portfolio</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#sbti-status">SBTi status</a><ul>
 <li class="toctree-l3"><a class="reference internal" href="#cta-storage-and-reproducibility">CTA storage and reproducibility</a></li>
 </ul>
@@ -123,9 +123,9 @@
 <td><p>Portfolio plus company fundamentals/emissions and target data.</p></td>
 <td><p><a class="reference download internal" download="" href="_downloads/8553c690f4505847d59dc6a797989627/PortfolioTemplate.csv"><code class="xref download docutils literal notranslate"><span class="pre">Portfolio</span> <span class="pre">CSV</span></code></a> and <a class="reference download internal" download="" href="_downloads/d16600f8589c0c47112a7407bd6f0c23/DataProviderTemplate.xlsx"><code class="xref download docutils literal notranslate"><span class="pre">provider</span> <span class="pre">workbook</span></code></a>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Aggregate existing company temperature scores</p></td>
+<tr class="row-odd"><td><p>Analyse a pre-scored portfolio</p></td>
 <td><p>One table containing scores, holdings, scopes and timeframes, plus data needed for the selected weighting method.</p></td>
-<td><p><a class="reference download internal" download="" href="_downloads/9214e2aca8ed9c2032d592ea1dcbe093/ReadyMadeScoresTemplate.xlsx"><code class="xref download docutils literal notranslate"><span class="pre">Ready-made</span> <span class="pre">scores</span> <span class="pre">workbook</span></code></a> and notebook 4b in <a class="reference internal" href="notebooks.html"><span class="doc">Getting Started with Notebooks</span></a>.</p></td>
+<td><p><a class="reference download internal" download="" href="_downloads/9214e2aca8ed9c2032d592ea1dcbe093/ReadyMadeScoresTemplate.xlsx"><code class="xref download docutils literal notranslate"><span class="pre">Pre-scored</span> <span class="pre">template</span></code></a> and notebook 4b (Pre-scored portfolio analysis) in <a class="reference internal" href="notebooks.html"><span class="doc">Getting Started with Notebooks</span></a>.</p></td>
 </tr>
 <tr class="row-even"><td><p>Calculate standalone portfolio coverage (WATS)</p></td>
 <td><p>Portfolio with investment values and LEI/ISIN identifiers, plus SBTi CTA data. No emissions or target workbook.</p></td>
@@ -241,9 +241,9 @@ for its meaning. Invalid targets can be skipped; review validation output
 and default-score use before interpreting results.</p>
 </section>
 </section>
-<section id="ready-made-company-scores">
-<h2>Ready-made company scores<a class="headerlink" href="#ready-made-company-scores" title="Link to this heading"></a></h2>
-<p>The app’s 4b importer reads the first sheet of an Excel file. Required
+<section id="pre-scored-portfolio">
+<h2>Pre-scored portfolio<a class="headerlink" href="#pre-scored-portfolio" title="Link to this heading"></a></h2>
+<p>The app’s <strong>Pre-scored portfolio</strong> option reads the first sheet of an Excel file. Required
 columns are <code class="docutils literal notranslate"><span class="pre">company_id</span></code>, <code class="docutils literal notranslate"><span class="pre">company_name</span></code>, <code class="docutils literal notranslate"><span class="pre">investment_value</span></code>,
 <code class="docutils literal notranslate"><span class="pre">scope</span></code>, <code class="docutils literal notranslate"><span class="pre">time_frame</span></code> and <code class="docutils literal notranslate"><span class="pre">temperature_score</span></code>. Use scope codes
 <code class="docutils literal notranslate"><span class="pre">S1</span></code>, <code class="docutils literal notranslate"><span class="pre">S2</span></code>, <code class="docutils literal notranslate"><span class="pre">S1S2</span></code>, <code class="docutils literal notranslate"><span class="pre">S3</span></code> or <code class="docutils literal notranslate"><span class="pre">S1S2S3</span></code> and timeframe codes
@@ -256,7 +256,7 @@ above. Supported grouping fields include sector, region, country and
 industry levels. The app drops unsupported extra columns. This workflow
 does not recalculate targets and does not offer coverage or scenarios in
 the app. Python aggregation also needs <code class="docutils literal notranslate"><span class="pre">temperature_results</span></code>; notebook
-4b shows how to prepare it. See <a class="reference internal" href="FunctionalOverview.html"><span class="doc">Functional Overview</span></a> for interpretation.</p>
+4b (Pre-scored portfolio analysis) shows how to prepare it. See <a class="reference internal" href="FunctionalOverview.html"><span class="doc">Functional Overview</span></a> for interpretation.</p>
 </section>
 <section id="sbti-status">
 <span id="id1"></span><h2>SBTi status<a class="headerlink" href="#sbti-status" title="Link to this heading"></a></h2>

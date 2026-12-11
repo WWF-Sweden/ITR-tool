@@ -41,6 +41,6 @@ Package Contents
 ----------------
 
 .. py:data:: __version__
-   :value: '1.7.4'
+   :value: '1.7.5'
 
 

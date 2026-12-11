@@ -53,7 +53,7 @@
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Using the App</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="#first-analysis-with-sample-data">First analysis with sample data</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#upload-and-edit-your-own-data">Upload and edit your own data</a></li>
-<li class="toctree-l2"><a class="reference internal" href="#use-pre-scored-data-4b-format">Use pre-scored data (4b format)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="#analyse-a-pre-scored-portfolio">Analyse a pre-scored portfolio</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#analysis-parameters-and-portfolio-coverage">Analysis parameters and portfolio coverage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#results-scenarios-and-export">Results, scenarios and export</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#save-and-reload-datasets">Save and reload datasets</a></li>
@@ -139,23 +139,26 @@ any data-cleaning or validation messages before running the analysis.
 Changes to scoring inputs or parameters require <strong>Run Analysis</strong> again.
 To load a different source, use <strong>Reload / Change Source</strong>.</p>
 </section>
-<section id="use-pre-scored-data-4b-format">
-<h2>Use pre-scored data (4b format)<a class="headerlink" href="#use-pre-scored-data-4b-format" title="Link to this heading"></a></h2>
-<p>Choose <strong>Pre-scored Data (4b format)</strong> to aggregate temperature scores
-already calculated by a data provider. Upload one Excel workbook, using
-its first sheet, with one row per company, scope and timeframe combination.
-Start with the <a class="reference download internal" download="" href="_downloads/9214e2aca8ed9c2032d592ea1dcbe093/ReadyMadeScoresTemplate.xlsx"><code class="xref download docutils literal notranslate"><span class="pre">ready-made</span> <span class="pre">scores</span> <span class="pre">template</span></code></a>.</p>
-<p>The required columns are <code class="docutils literal notranslate"><span class="pre">company_id</span></code>, <code class="docutils literal notranslate"><span class="pre">company_name</span></code>,
-<code class="docutils literal notranslate"><span class="pre">investment_value</span></code>, <code class="docutils literal notranslate"><span class="pre">scope</span></code>, <code class="docutils literal notranslate"><span class="pre">time_frame</span></code> and <code class="docutils literal notranslate"><span class="pre">temperature_score</span></code>.
-For example, use <code class="docutils literal notranslate"><span class="pre">S1S2</span></code> for a combined scope and <code class="docutils literal notranslate"><span class="pre">MID</span></code> for a timeframe.
-Select scopes and timeframes present in the file. WATS uses investment
-values; other methods also require the relevant emissions and financial
-columns listed in <a class="reference internal" href="DataRequirements.html"><span class="doc">Data Requirements</span></a>.</p>
+<section id="analyse-a-pre-scored-portfolio">
+<h2>Analyse a pre-scored portfolio<a class="headerlink" href="#analyse-a-pre-scored-portfolio" title="Link to this heading"></a></h2>
+<p>Choose <strong>Pre-scored portfolio</strong> to aggregate temperature scores you already
+have, for example from a data provider. Select <strong>Sample file</strong> to try the
+feature with 300 fictional companies, or <strong>Upload my own file</strong>. The sample
+file can also be downloaded and used as a template.</p>
+<p>Use one Excel workbook, with the data on its first sheet and one row per
+company, scope and timeframe combination. The required columns are
+<code class="docutils literal notranslate"><span class="pre">company_id</span></code>, <code class="docutils literal notranslate"><span class="pre">company_name</span></code>, <code class="docutils literal notranslate"><span class="pre">investment_value</span></code>, <code class="docutils literal notranslate"><span class="pre">scope</span></code>,
+<code class="docutils literal notranslate"><span class="pre">time_frame</span></code> and <code class="docutils literal notranslate"><span class="pre">temperature_score</span></code>. For example, use <code class="docutils literal notranslate"><span class="pre">S1S2</span></code> for a
+combined scope and <code class="docutils literal notranslate"><span class="pre">MID</span></code> for a timeframe. Select scopes and timeframes
+present in the file. WATS uses investment values; other methods also
+require the relevant emissions and financial columns listed in
+<a class="reference internal" href="DataRequirements.html"><span class="doc">Data Requirements</span></a>.</p>
 <p>The app aggregates these scores without recalculating company targets.
 Portfolio coverage, SBTi Factor adjustments, target editing and what-if
 scenarios are not available in this mode. Additional columns are limited
 to those supported by the pre-scored importer; use Python for custom
-extensions. For a worked example, see notebook 4b in <a class="reference internal" href="notebooks.html"><span class="doc">Getting Started with Notebooks</span></a>.</p>
+extensions. For a worked example, see notebook 4b (Pre-scored portfolio
+analysis) in <a class="reference internal" href="notebooks.html"><span class="doc">Getting Started with Notebooks</span></a>.</p>
 </section>
 <section id="analysis-parameters-and-portfolio-coverage">
 <h2>Analysis parameters and portfolio coverage<a class="headerlink" href="#analysis-parameters-and-portfolio-coverage" title="Link to this heading"></a></h2>
@@ -187,9 +190,10 @@ coverage. CTA status labels and identifier matching are explained under
 <h2>Results, scenarios and export<a class="headerlink" href="#results-scenarios-and-export" title="Link to this heading"></a></h2>
 <p><strong>Portfolio Overview</strong> shows the aggregated scores by timeframe and scope.
 <strong>Hotspot Analysis</strong> provides filters and chart options, and <strong>Company
-Analysis</strong> shows individual scores and contributing companies. Read chart
-labels carefully: filtered or descriptive charts do not necessarily use
-the same weighting as the selected portfolio aggregation method.</p>
+Analysis</strong> shows individual scores and contributing companies. Hotspot Analysis,
+Company Analysis and the engagement candidates in What-If
+Scenarios use the selected aggregation method, for one timeframe and scope
+at a time.</p>
 <p>In <strong>What-If Scenarios</strong>, choose a scenario type, engagement type and
 comparison timeframe/scope. Select engagement candidates when applicable
 and click <strong>Run Scenario Analysis</strong>. These results illustrate changed

@@ -93,10 +93,9 @@ Notebook guide
    * - 4. Portfolio aggregations
      - Explore the portfolio weighting methods.
      - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4_portfolio_aggregations.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4_portfolio_aggregations.ipynb>`__
-   * - 4b. Ready-made temperature scores
-     - Aggregate company scores supplied by a provider.
-     - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4b_portfolio_agg_readymade_TS.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4b_portfolio_agg_readymade_TS.ipynb>`__
-   * - 5. Reporting
+   * - 4b. Pre-scored portfolio analysis
+     - Aggregate and analyse temperature scores you already have, e.g. from a data provider.
+     - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__   * - 5. Reporting
      - Inspect, anonymize and export analysis data.
      - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/5_reporting.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/5_reporting.ipynb>`__
    * - Standalone portfolio coverage
@@ -110,8 +109,8 @@ For errors involving paths, kernels, identifiers or CTA files, see
 The target-based examples use the fictional 360-company dataset:
 ``examples/data/data_provider_example_360.xlsx`` and
 ``examples/data/example_portfolio_360.csv``. The standalone coverage notebook
-uses the portfolio from the same pair. Notebook 4b uses its separate
-ready-made-score workbook, ``example_data_provider_TS.xlsx``.
+uses the portfolio from the same pair. Notebook 4b uses a separate pre-scored 
+workbook with 300 fictional companies, ``example_data_provider_TS.xlsx``.
 Download the :download:`360-company portfolio <../examples/data/example_portfolio_360.csv>`
 and :download:`provider workbook <../examples/data/data_provider_example_360.xlsx>`
 if you want to inspect the input files directly.
