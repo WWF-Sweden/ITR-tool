@@ -175,7 +175,7 @@ def plot_grouped_heatmap(grouped_aggregations, analysis_parameters):
             else:
                 grid[i, j] = np.nan
 
-    current_cmap = copy.copy(matplotlib.cm.get_cmap('OrRd'))
+    current_cmap = matplotlib.colormaps['OrRd'].copy()
     current_cmap.set_bad(color='grey', alpha=0.4)
 
     fig = plt.figure(figsize=(0.9*len(groups[group_1]), 0.8*len(groups[group_2])))

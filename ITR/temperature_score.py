@@ -402,7 +402,7 @@ class TemperatureScore(PortfolioAggregation):
         s1s2_ghg = s1s2[self.c.COLS.GHG_SCOPE12]
         s3_ghg = s3[self.c.COLS.GHG_SCOPE3]
 
-        if s1_ghg > 0 and s2_ghg > 0 and s3_ghg > 0:
+        if s1_ghg > 0 and s2_ghg > 0 and s3_ghg > 0:   #type: ignore
             combined_TS = (s1.temperature_score * s1_ghg + 
             s2.temperature_score * s2_ghg + 
             s3.temperature_score * s3_ghg
@@ -413,8 +413,8 @@ class TemperatureScore(PortfolioAggregation):
             ) / (s1_ghg + s2_ghg + s3_ghg)
             combined_targets = list((s1.target_ids or []) + 
             (s2.target_ids or []) + (s3.target_ids or [])) or []
-        elif s1s2_ghg > 0 and s3_ghg > 0:
-            if s1s2.to_calculate:
+        elif s1s2_ghg > 0 and s3_ghg > 0:           #type: ignore
+            if s1s2.to_calculate:                   #type: ignore
                 combined_TS = (s1s2.temperature_score * s1s2_ghg + 
                 s3.temperature_score * s3_ghg
                 ) / (s1s2_ghg + s3_ghg)
@@ -699,17 +699,17 @@ class TemperatureScore(PortfolioAggregation):
         ].copy()
         filtered_data[self.grouping] = filtered_data[self.grouping].fillna("unknown")
         
-        dup_mask = filtered_data[self.c.COLS.COMPANY_NAME].duplicated(keep=False)
+        dup_mask = filtered_data[self.c.COLS.COMPANY_ID].duplicated(keep=False)
         if dup_mask.any():
-            dup_companies = filtered_data.loc[dup_mask, self.c.COLS.COMPANY_NAME].unique().tolist()
+            n_duplicates = filtered_data.loc[dup_mask, self.c.COLS.COMPANY_ID].nunique()
             logging.warning(
                 "Duplicate company entries detected for %d company/companies in "
                 "time_frame=%s, scope=%s. "
-                "Consolidating by company_name — investment_value is summed, "
+                "Consolidating by company_id — investment_value is summed, "
                 "temperature_score is investment-weighted, other columns take first value.",
-                len(dup_companies), time_frame.value, scope.name,
+                n_duplicates, time_frame.value, scope.name,
             )
-            _key = [self.c.COLS.COMPANY_NAME]
+            _key = [self.c.COLS.COMPANY_ID]
             filtered_data["_iv_ts"] = (
                 filtered_data[self.c.COLS.INVESTMENT_VALUE]
                 * filtered_data[self.c.COLS.TEMPERATURE_SCORE]
