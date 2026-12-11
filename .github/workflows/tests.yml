@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10","3.11", "3.12", "3.13", "3.14"]
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v5
@@ -24,14 +24,14 @@ jobs:
         run: python -m unittest discover -s test -v
 
   lowest-versions:
-    name: Lowest supported versions (Python 3.10)
+    name: Lowest supported versions (Python 3.11)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
       - uses: astral-sh/setup-uv@v6
       - name: Install with lowest allowed dependencies
         run: |
-          uv venv --python 3.10
+          uv venv --python 3.11
           uv pip install -e . --resolution lowest-direct
       - name: Run tests
         run: uv run --no-sync python -m unittest discover -s test -v

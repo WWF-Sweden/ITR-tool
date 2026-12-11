@@ -23,7 +23,7 @@ results before ending the Colab session.
 Local Jupyter
 -------------
 
-Install Python 3.10 or later and Git. Clone the repository:
+Install Python 3.11 or later and Git. Clone the repository:
 
 .. code-block:: console
 

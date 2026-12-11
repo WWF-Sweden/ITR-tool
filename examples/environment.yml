@@ -5,7 +5,7 @@ channels:
 dependencies:
   - git>=2.28
   - pip>=20.2
-  - python>=3.10
+  - python>=3.11
   - jupyter>=1.0.0
   - pip:
     - git+https://github.com/WWF-Sweden/ITR-tool

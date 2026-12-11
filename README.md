@@ -24,7 +24,7 @@ the notebooks and the shared Sphinx documentation. The Streamlit app is in
 [WWF-ITR-APP](https://github.com/WWF-Sweden/WWF-ITR-APP).
 Installing the engine alone does not install the app.
 
-Use Python 3.10 or later in a virtual environment:
+Use Python 3.11 or later in a virtual environment:
 
 ```sh
 python -m pip install wwf-itr
