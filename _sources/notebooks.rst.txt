@@ -23,7 +23,7 @@ results before ending the Colab session.
 Local Jupyter
 -------------
 
-Install Python 3.10 or later and Git. Clone the repository:
+Install Python 3.11 or later and Git. Clone the repository:
 
 .. code-block:: console
 
@@ -95,7 +95,8 @@ Notebook guide
      - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4_portfolio_aggregations.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4_portfolio_aggregations.ipynb>`__
    * - 4b. Pre-scored portfolio analysis
      - Aggregate and analyse temperature scores you already have, e.g. from a data provider.
-     - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__   * - 5. Reporting
+     - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/4b_prescored_portfolio_analysis.ipynb>`__   
+   * - 5. Reporting
      - Inspect, anonymize and export analysis data.
      - `GitHub <https://github.com/WWF-Sweden/ITR-tool/blob/main/examples/5_reporting.ipynb>`__ | `Colab <https://colab.research.google.com/github/WWF-Sweden/ITR-tool/blob/main/examples/5_reporting.ipynb>`__
    * - Standalone portfolio coverage
